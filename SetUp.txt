@@ -1,5 +1,57 @@
+# 1. Initialize Git repository (only once, first time)
+git init
+
+# 2. Check current status
+git status
+
+# 3. Connect your local repo to GitHub
+git remote add origin git@github.com:SimpleCoder11/Tutorial.git
+
+# 4. Verify the connection
+git remote -v
+
+# 5. Stage all files for commit
+git add .
+
+# 6. Commit your changes to main branch
+git commit -m "Initial commit"
+
+# 7. Create a new branch and switch to it
+git checkout -b develop
+
+# 8. Verify which branch you're on
+git branch
+
+# 9. Push the new branch to GitHub
+git push origin develop
+
+
+===============================================
 git init
 git status
 git add .
-git commit -m "message"
-git remote add origin git@github.com:yourusername/your-repo.git
+git commit -m "Initial commit"
+git remote add origin git@github.com:SimpleCoder11/Tutorial.git
+git remote -v
+git push origin main
+
+===================================================
+git checkout -b develop              # Create local branch
+git commit -m "First commit"        # Make commit
+git push -u origin develop          # Push and link to remote
+
+=======================================================
+# 1. Check what files you changed
+git status
+
+# 2. Add the changed files
+git add .
+
+# 3. Or add specific file
+git add filename.js
+
+# 4. Commit your changes
+git commit -m "Description of what you changed"
+
+# 5. Push to GitHub
+git push origin main
